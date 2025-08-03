@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: linear-gradient(to right,orange,pink);
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+height: 100vh;
+
+}
+.container1{
+background-color: rgba(255,255,255,0.2);
+  backdrop-filter: blur(4px);
+  border: 1px solid orange;
+  height: 40vh;
+  width: 45vh;
+  display: flex;
+  flex-direction: column;
+align-items: center;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.container{
+    padding: 30px;
+    border-radius: 12px;
+    
+}
+h1{
+    margin-top: 4px;
+}
+.input-section{
+    display: flex;
+    gap: 4px;
+}
+#taskInput{
+    flex: 1;
+    padding: 10px;
+    font-size: 0.8rem;
+}
+#addbtn{
+    padding: 10px 15px;
+background-color: rgb(201, 197, 197);
+border: none;
+}
+ul{
+    list-style: none;
+    padding:0;
+    margin-top: 20px;
+}
+ul li{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 20px;
+padding: 10px;
+background: white;
+color: #b63007;
+}
+.complete{
+    text-decoration: line-through;
+    color: gray;
+    padding: 6px;
+
+}
+.delete{
+    background-color: red;
+ color: white;
+ border: none;
+ padding: 6px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
